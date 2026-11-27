@@ -1,3 +1,7 @@
+# wobkot 2.0
+this is my fork of the wobkot exploit, with a plethora of stability fixes and payloads. original README below.
+
+
 # wobkot
 
 Updated userland to use newer JSC bugs.
